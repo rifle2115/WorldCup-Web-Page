@@ -1,0 +1,24 @@
+# Third-party artwork — kept locally, deliberately not published.
+# The FIFA World Cup Trophy and the World Cup 26 emblem are protected
+# designs/marks. Drop your own copies in here to see them locally; the
+# page falls back to a drawn SVG trophy and glyph without them.
+trophy.png
+trophy.jpg
+trophy.jpeg
+trophy.webp
+logo.png
+logo.jpg
+logo.jpeg
+logo.webp
+logo.svg
+
+# local tooling / editor state
+.claude/
+.vscode/
+.idea/
+*.log
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
